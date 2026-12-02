@@ -1,6 +1,6 @@
 [![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200&ref=e9k2541y)
-[![make.fun rank](https://make.fun/badge/best-gardening-game-20261201-2200/rank.svg?owner=farcasteralpha&repo=makefun-best-gardening-game-20261201-2200)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200&ref=e9k2541y)
-[![make.fun reward](https://make.fun/badge/best-gardening-game-20261201-2200/reward.svg?owner=farcasteralpha&repo=makefun-best-gardening-game-20261201-2200)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200&ref=e9k2541y)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/farcasteralpha/makefun-best-gardening-game-20261201-2200/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/farcasteralpha/makefun-best-gardening-game-20261201-2200/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 # 🌻 Taman Musim — Gardening Game
 
